@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Doc Image Saver</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand">Doc Image Saver</div>
+        <div class="spacer"></div>
+        <span id="status" class="badge">Loading…</span>
+      </div>
+
+      <div class="toolbar">
+        <button id="downloadSplit" class="btn primary">Download Images (no ZIP)</button>
+        <button id="downloadExact" class="btn ghost">Download Exact (ZIP)</button>
+      </div>
+
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty">No images found in this Google Doc.</div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
